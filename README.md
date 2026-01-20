@@ -1,73 +1,83 @@
-# Welcome to your Lovable project
+🛒 ShopSphere
+Modern E-Commerce Web Application
 
-## Project info
+ShopSphere is a full-featured e-commerce web application built using React that provides a seamless online shopping experience. It supports product browsing, cart management, secure checkout, and order tracking with a clean and responsive UI.
 
-**URL**: https://lovable.dev/projects/6b8449d1-f7bd-48db-90ad-64bc3ee02f14
+Designed with scalability and performance in mind, ShopSphere is ideal for modern online retail solutions.
 
-## How can I edit this code?
+✨ Key Features
+🛍️ Product Management
 
-There are several ways of editing your application.
+Browse products with images, prices, and descriptions
 
-**Use Lovable**
+Category-based filtering and search
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/6b8449d1-f7bd-48db-90ad-64bc3ee02f14) and start prompting.
+Dynamic product listing with real-time updates
 
-Changes made via Lovable will be committed automatically to this repo.
+🛒 Shopping Cart
 
-**Use your preferred IDE**
+Add / remove products from cart
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Quantity management
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Automatic price calculation
 
-Follow these steps:
+Persistent cart using local storage
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+💳 Checkout & Orders
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Smooth checkout experience
 
-# Step 3: Install the necessary dependencies.
-npm i
+Order summary before purchase
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+Address and payment details handling
 
-**Edit a file directly in GitHub**
+Order confirmation screen
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+📦 Order Management
 
-**Use GitHub Codespaces**
+View order history
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Track order status
 
-## What technologies are used for this project?
+Order summary with total price and items
 
-This project is built with:
+🔐 Authentication
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Secure user authentication
 
-## How can I deploy this project?
+Login / Register functionality
 
-Simply open [Lovable](https://lovable.dev/projects/6b8449d1-f7bd-48db-90ad-64bc3ee02f14) and click on Share -> Publish.
+Protected routes for checkout and orders
 
-## Can I connect a custom domain to my Lovable project?
+🧠 Why ShopSphere?
 
-Yes, you can!
+Clean and modern UI
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+Fully responsive for all devices
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Fast performance with React
+
+Scalable architecture
+
+Easy to integrate backend or payment gateways
+
+🛠 Tech Stack
+
+Frontend: React (Vite), JavaScript, HTML, CSS
+
+State Management: React Hooks / Context API
+
+Backend (Optional): Firebase / Node.js
+
+Database: Firebase Firestore / REST API
+
+Deployment: Netlify / Vercel
+
+📱 Platform Support
+
+Web (Desktop & Mobile)
+
+Progressive Web App (Optional)
+
+Easily extendable to mobile apps
